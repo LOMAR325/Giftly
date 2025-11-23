@@ -1,0 +1,65 @@
+.summary {
+  background: $white;
+  border-radius: 20px;
+  padding: 23px 35px 30px 30px;
+
+  &__row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 13px;
+    border-bottom: 2px solid #E8E8E8;
+  }
+
+  &__label {
+    font-weight: 500;
+    font-size: 35px;
+  }
+
+  &__total {
+    font-size: 35px;
+    font-weight: 400;
+  }
+
+  &__checkout {
+    margin-top: 35px;
+    padding: 25px 0 !important;
+    width: 100%;
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: $bp-lg) {
+  .summary {
+    padding: 20px 22px 24px;
+  }
+
+  .summary__label,
+  .summary__total {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: $bp-md) {
+  .summary__label,
+  .summary__total {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: $bp-sm) {
+  .summary {
+    padding: 18px 18px 22px;
+  }
+
+  .summary__label,
+  .summary__total {
+    font-size: 22px;
+  }
+
+  .summary__checkout {
+    margin-top: 24px;
+    padding: 18px 0 !important;
+  }
+}

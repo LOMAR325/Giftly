@@ -1,0 +1,127 @@
+.hero {
+    padding: 58px 0 56px;
+
+    &__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__title {
+        margin-top: 88px !important;
+        font-size: 70px;
+        font-weight: 600;
+        margin: 0 0 18px 0;
+        line-height: 100%;
+    }
+
+    &__subtitle {
+        color: $muted;
+        font-size: 30px;
+        font-weight: 300;
+        line-height: 100%;
+        margin-top: 50px;
+        width: 555px;
+    }
+
+    &__cta {
+        text-decoration: none;
+    }
+
+    .btn {
+        display: inline-block;
+        border-radius: 20px;
+        font-size: 20px;
+        padding: 22px 56px;
+        font-weight: 600;
+        margin-top: 110px;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+
+
+        &--primary {
+            background: $accent;
+            color: $white;
+            box-shadow: 0 10px 24px rgba(255, 111, 97, 0.14);
+
+        }
+    }
+}
+@media (max-width: 1200px) {
+  .hero__left {
+    width: 40vw;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero {
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+
+  .hero__inner {
+    flex-direction: column-reverse;
+    gap: 24px;
+  }
+
+  .hero__left {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 90vw;
+  }
+
+  .hero__title {
+    margin-top: 16px !important;
+    font-size: 44px;
+    line-height: 1.1;
+  }
+
+  .hero__subtitle {
+    margin-top: 18px;
+    width: 100%;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .hero .btn {
+    margin-top: 32px;
+  }
+
+  .hero__right img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 28px;
+    padding-bottom: 32px;
+  }
+
+  .hero__title {
+    font-size: 32px;
+  }
+
+  .hero__subtitle {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero__title {
+    font-size: 28px;
+  }
+
+  .hero__subtitle {
+    font-size: 16px;
+  }
+
+  .hero .btn {
+    width: 100%;
+    text-align: center;
+    margin-top: 24px;
+  }
+}

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giftly — Отзывы</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Montserrat+Alternates:wght@600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="scss/reviews.css">
+</head>
+
+<body class="page">
+    <header class="header container">
+        <div class="header__grid">
+            <div class="header__left">
+                <a class="header__logo" href="index.html" aria-label="Giftly">
+                    <img src="assets/images/logo.png" alt="logo">
+                </a>
+            </div>
+
+            <nav class="header__center" aria-label="Главное меню">
+                <ul class="nav nav--main">
+                    <li class="nav__item"><a class="nav__link" href="index.html">О нас</a></li>
+                    <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог</a></li>
+                    <li class="nav__item"><a class="nav__link" href="reviews.html">Отзывы</a></li>
+                    <li class="nav__item"><a class="nav__link" href="404.html">Подборки</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__right">
+                <a class="icon-btn" href="404.html" aria-label="Поиск">
+                    <img src="assets/images/loop_icon.png" alt="">
+                </a>
+                <a class="icon-btn" href="cart.html" aria-label="Корзина">
+                    <img src="assets/images/cart_icon.png" alt="">
+                </a>
+                <a class="icon-btn" href="404.html" aria-label="Профиль">
+                    <img src="assets/images/person_icon.png" alt="">
+                </a>
+            </div>
+
+
+            <button class="header__burger" type="button" aria-label="Открыть меню">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="reviews">
+        <div class="container">
+            <h1 class="reviews__title">Отзывы</h1>
+
+            <section class="review-list">
+                <h2 class="visually-hidden">Список отзывов</h2>
+                <article class="review-card">
+                    <div class="review-card__media review-card__media--blue">
+                        <img class="review-card__img" src="assets/images/steering-wheel.png" alt="" width="130"
+                            height="130">
+                    </div>
+
+                    <div class="review-card-block">
+                        <div class="review-card__head">
+                            <div class="review-card__avatar review-card__avatar--blue" aria-hidden="true">А</div>
+                            <h2 class="review-card__author">Анна, Минск</h2>
+                            <div class="review-card__actions">
+                                <button class="review-card__icon" aria-label="Нравится"><img
+                                        src="assets/images/like.png" alt="" width="24" height="24"></button>
+                                <button class="review-card__icon" aria-label="Не нравится"><img
+                                        src="assets/images/dislike.png" alt="" width="24" height="24"></button>
+                            </div>
+                        </div>
+
+                        <div class="review-card__rating">
+                            <span class="visually-hidden">Рейтинг 5 из 5</span>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+
+
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                        </div>
+
+                        <p class="review-card__text">Спасибо большое за такой классный сервис! Заказ оформила за пару
+                            минут,
+                            подарок
+                            пришёл быстро и был очень красиво упакован — даже не пришлось думать о коробке. Друг был в
+                            восторге,
+                            обязательно закажу ещё!</p>
+                    </div>
+
+                </article>
+
+                <article class="review-card">
+                    <div class="review-card__media review-card__media--peach">
+                        <img class="review-card__img" src="assets/images/christmas-tree.png" alt="" width="130"
+                            height="130">
+                    </div>
+                    <div class="review-card-block">
+
+                        <div class="review-card__head">
+                            <div class="review-card__avatar review-card__avatar--peach" aria-hidden="true">Д</div>
+                            <h2 class="review-card__author">Дима, Гродно</h2>
+                            <div class="review-card__actions">
+                                <button class="review-card__icon" aria-label="Нравится"><img
+                                        src="assets/images/like.png" alt="" width="24" height="24"></button>
+                                <button class="review-card__icon" aria-label="Не нравится"><img
+                                        src="assets/images/dislike.png" alt="" width="24" height="24"></button>
+                            </div>
+                        </div>
+
+                        <div class="review-card__rating">
+                            <span class="visually-hidden">Рейтинг 4 из 5</span>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                        </div>
+
+                        <p class="review-card__text">Очень понравился сайт — всё понятно, большой выбор, легко подобрать
+                            подарок по
+                            интересам и бюджету. Заказ доставили вовремя, упаковка качественная. Мама была рада, спасибо
+                            команде!</p>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-card__media review-card__media--lavender">
+                        <img class="review-card__img" src="assets/images/camera.png" alt="" width="130" height="130">
+                    </div>
+                    <div class="review-card-block">
+
+                        <div class="review-card__head">
+                            <div class="review-card__avatar review-card__avatar--lavender" aria-hidden="true">К</div>
+                            <h2 class="review-card__author">Катя, Витебск</h2>
+                            <div class="review-card__actions">
+                                <button class="review-card__icon" aria-label="Нравится"><img
+                                        src="assets/images/like.png" alt="" width="24" height="24"></button>
+                                <button class="review-card__icon" aria-label="Не нравится"><img
+                                        src="assets/images/dislike.png" alt="" width="24" height="24"></button>
+                            </div>
+                        </div>
+
+                        <div class="review-card__rating">
+                            <span class="visually-hidden">Рейтинг 2 из 5</span>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                        </div>
+
+                        <p class="review-card__text">Заказывала уже несколько раз, и каждый раз всё отлично! Удобный
+                            поиск,
+                            быстрый
+                            отклик, красивые подарки. Мне нравится, что сайт предлагает идеи по разным событиям — это
+                            реально помогает,
+                            когда не знаешь, что подарить.</p>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <div class="review-card__media review-card__media--green">
+                        <img class="review-card__img" src="assets/images/books.png" alt="" width="130" height="130">
+                    </div>
+                    <div class="review-card-block">
+
+                        <div class="review-card__head">
+                            <div class="review-card__avatar review-card__avatar--green" aria-hidden="true">Л</div>
+                            <h2 class="review-card__author">Леша, Брест</h2>
+                            <div class="review-card__actions">
+                                <button class="review-card__icon" aria-label="Нравится"><img
+                                        src="assets/images/like.png" alt="" width="24" height="24"></button>
+                                <button class="review-card__icon" aria-label="Не нравится"><img
+                                        src="assets/images/dislike.png" alt="" width="24" height="24"></button>
+                            </div>
+                        </div>
+
+                        <div class="review-card__rating">
+                            <span class="visually-hidden">Рейтинг 5 из 5</span>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                            <svg width="20" height="19" viewBox="0 0 20 19" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path
+                                    d="M10 15.27L16.18 19L14.54 11.97L20 7.24L12.81 6.63L10 0L7.19 6.63L0 7.24L5.46 11.97L3.82 19L10 15.27Z"
+                                    fill="#FFC107" />
+                            </svg>
+                        </div>
+
+                        <p class="review-card__text">Очень понравился ваш сервис. Сайт помог быстро выбрать подарок для
+                            коллеги по
+                            фильтрам — сэкономил время. Порадовала красивая упаковка и качество подарка. Буду
+                            рекомендовать
+                            друзьям и
+                            коллегам!</p>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__contacts">
+                <div class="footer__line">Телефон: +375 (29) 123-45-67</div>
+                <div class="footer__line">Email: info@giftly.by</div>
+                <div class="footer__line">Адрес: г. Минск, ул. Подарочная, 10</div>
+            </div>
+
+            <div class="footer__links">
+                <div class="footer__links-block">
+                    <div class="footer__social">Instagram</div>
+                    <div class="footer__social">Facebook</div>
+                    <div class="footer__social">Telegram</div>
+                </div>
+            </div>
+
+            <div class="footer__brand">
+                <img src="assets/images/logo.png" alt="logo">
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

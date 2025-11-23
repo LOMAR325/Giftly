@@ -1,0 +1,59 @@
+.footer {
+    margin-top: 51px;
+    padding-top: 22px;
+    border-top: 2px solid #D2D2D2;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 12px;
+        align-items: center;
+    }
+
+    &__contacts {
+        color: $muted;
+        font-size: 14px;
+    }
+
+    &__line {
+        font-size: 20px;
+        line-height: 140%;
+        font-weight: 400;
+        letter-spacing: 0.15px;
+    }
+
+    &__links {
+        justify-content: center;
+        display: flex;
+        color: $muted;
+
+        &-block {
+            text-align: center;
+        }
+    }
+
+    &__social {
+        font-size: 26px;
+        font-weight: 500;
+        line-height: 160%;
+    }
+
+    &__brand {
+        margin-top: 4px;
+        display: flex;
+        justify-content: right;
+    }
+}
+
+@media (max-width: 576px) {
+    .footer__grid {
+        display: flex;
+        gap: 32px;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .footer__contacts {
+        text-align: center;
+    }
+}

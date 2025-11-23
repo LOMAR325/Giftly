@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Giftly — Главная</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <link rel="stylesheet" href="scss/style.css">
+</head>
+
+<body>
+    <header class="header container">
+        <div class="header__grid">
+            <div class="header__left">
+                <a class="header__logo" href="index.html" aria-label="Giftly">
+                    <img src="assets/images/logo.png" alt="logo">
+                </a>
+            </div>
+
+            <nav class="header__center" aria-label="Главное меню">
+                <ul class="nav nav--main">
+                    <li class="nav__item"><a class="nav__link" href="index.html">О нас</a></li>
+                    <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог</a></li>
+                    <li class="nav__item"><a class="nav__link" href="reviews.html">Отзывы</a></li>
+                    <li class="nav__item"><a class="nav__link" href="404.html">Подборки</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__right">
+                <a class="icon-btn" href="404.html" aria-label="Поиск">
+                    <img src="assets/images/loop_icon.png" alt="">
+                </a>
+                <a class="icon-btn" href="cart.html" aria-label="Корзина">
+                    <img src="assets/images/cart_icon.png" alt="">
+                </a>
+                <a class="icon-btn" href="404.html" aria-label="Профиль">
+                    <img src="assets/images/person_icon.png" alt="">
+                </a>
+            </div>
+
+
+            <button class="header__burger" type="button" aria-label="Открыть меню">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__left">
+                    <h1 class="hero__title">Найди лучший подарок</h1>
+                    <p class="hero__subtitle">Откройте для себя лучший подарок для любого повода и любого человека</p>
+                    <a class="btn btn--primary hero__cta" href="catalog.html">Найти подарок</a>
+                </div>
+
+                <div class="hero__right" aria-hidden="true">
+                    <img src="assets/images/main-block_img.png" alt="Иллюстрация">
+                </div>
+            </div>
+        </section>
+
+        <section class="section categories">
+            <div class="container">
+                <h2 class="section__title">Популярные категории</h2>
+
+                <div class="categories__grid">
+                    <article class="category category--red">
+                        <div class="category__icon-wrap"><img class="category__icon" src="assets/images/earings.png"
+                                alt=""></div>
+                        <h3 class="category__title">Для нее</h3>
+                    </article>
+
+                    <article class="category category--blue">
+                        <div class="category__icon-wrap"><img class="category__icon" src="assets/images/screwdriver.png"
+                                alt=""></div>
+                        <h3 class="category__title">Для него</h3>
+                    </article>
+
+                    <article class="category category--purpur">
+                        <div class="category__icon-wrap"><img class="category__icon" src="assets/images/camera.png"
+                                alt=""></div>
+                        <h3 class="category__title">Электроника</h3>
+                    </article>
+
+                    <article class="category category--yellow">
+                        <div class="category__icon-wrap"><img class="category__icon" src="assets/images/bagpack.png"
+                                alt=""></div>
+                        <h3 class="category__title">Для школы</h3>
+                    </article>
+
+                    <article class="category category--green">
+                        <div class="category__icon-wrap"><img class="category__icon" src="assets/images/books.png"
+                                alt=""></div>
+                        <h3 class="category__title">Книги</h3>
+                    </article>
+
+                    <article class="category category--cream">
+                        <div class="category__icon-wrap"><img class="category__icon"
+                                src="assets/images/christmas-tree.png" alt=""></div>
+                        <h3 class="category__title">Рождество</h3>
+                    </article>
+
+                    <article class="category category--red">
+                        <div class="category__icon-wrap"><img class="category__icon" src="assets/images/fishing.png"
+                                alt=""></div>
+                        <h3 class="category__title">Для рыбалки</h3>
+                    </article>
+
+                    <article class="category category--blue">
+                        <div class="category__icon-wrap"><img class="category__icon"
+                                src="assets/images/steering-wheel.png" alt=""></div>
+                        <h3 class="category__title">Для машины</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reviews">
+            <div class="container">
+                <h2 class="section__title">Наши отзывы</h2>
+
+                <div class="reviews__wrap">
+                    <button class="reviews__arrow reviews__arrow--left" aria-label="next"><img
+                            src="assets/images/arrow-left.png" alt=""></button>
+
+                    <div class="reviews__viewport">
+                        <div class="reviews__list">
+                            <div class="review-card">
+                                <div class="review-card__meta">
+                                    <div class="review-card__avatar review-card__avatar--blue">А</div>
+                                    <div class="review-card__who">Анна, Минск</div>
+                                </div>
+                                <p class="review-card__text">Спасибо большое за такой классный сервис! Заказ оформила за
+                                    пару минут, подарок пришёл быстро и был очень красиво упакован — даже не пришлось
+                                    думать о коробке. Друг был в восторге, обязательно закажу ещё!</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-card__meta">
+                                    <div class="review-card__avatar review-card__avatar--red">Д</div>
+                                    <div class="review-card__who">Дима, Гродно</div>
+                                </div>
+                                <p class="review-card__text">Очень понравился сайт — всё понятно, большой выбор, легко
+                                    подобрать подарок по интересам и бюджету. Заказ доставили вовремя, упаковка
+                                    качественная. Мама была рада, спасибо команде!</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-card__meta">
+                                    <div class="review-card__avatar review-card__avatar--purpur">К</div>
+                                    <div class="review-card__who">Катя, Витебск</div>
+                                </div>
+                                <p class="review-card__text">Заказывала уже несколько раз, и каждый раз всё отлично!
+                                    Удобный поиск, быстрый отклик, красивые подарки. Мне нравится, что сайт предлагает
+                                    идеи по разным событиям — это реально помогает, когда не знаешь, что подарить.</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-card__meta">
+                                    <div class="review-card__avatar review-card__avatar--red">Д</div>
+                                    <div class="review-card__who">Дима, Гродно</div>
+                                </div>
+                                <p class="review-card__text">Очень понравился сайт — всё понятно, большой выбор, легко
+                                    подобрать подарок по интересам и бюджету. Заказ доставили вовремя, упаковка
+                                    качественная. Мама была рада, спасибо команде!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="reviews__arrow reviews__arrow--right" aria-label="next"><img
+                            src="assets/images/arrow-right.png" alt=""></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section features">
+            <div class="container">
+                <div class="features__grid">
+                    <div class="feature feature--center">
+                        <h2 class="feature__headline">Почему мы?</h2>
+                    </div>
+                    <div class="feature feature--blue">
+                        <div class="feature__icon"><img src="assets/images/antivirus.png" alt=""></div>
+                        <div class="feature__title">Лучшее качество</div>
+                    </div>
+                    <div class="feature feature--red">
+                        <div class="feature__icon"><img src="assets/images/box.png" alt=""></div>
+                        <div class="feature__title">Подарочный бокс</div>
+                    </div>
+
+                    <div class="feature feature--purpur">
+                        <div class="feature__icon"><img src="assets/images/smile.png" alt=""></div>
+                        <div class="feature__title">Гарантия радости</div>
+                    </div>
+
+                    <div class="feature feature--yellow">
+                        <div class="feature__icon"><img src="assets/images/loupe.png" alt=""></div>
+                        <div class="feature__title">Лучший подбор</div>
+                    </div>
+
+
+                    <div class="feature feature--purpur">
+                        <div class="feature__icon"><img src="assets/images/giftbox-img.png" alt=""></div>
+                        <div class="feature__title">Большой выбор</div>
+                    </div>
+                    <div class="feature feature--green">
+                        <div class="feature__icon"><img src="assets/images/delivery.png" alt=""></div>
+                        <div class="feature__title">Быстрая доставка</div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__contacts">
+                <div class="footer__line">Телефон: +375 (29) 123-45-67</div>
+                <div class="footer__line">Email: info@giftly.by</div>
+                <div class="footer__line">Адрес: г. Минск, ул. Подарочная, 10</div>
+            </div>
+
+            <div class="footer__links">
+                <div class="footer__links-block">
+                    <div class="footer__social">Instagram</div>
+                    <div class="footer__social">Facebook</div>
+                    <div class="footer__social">Telegram</div>
+                </div>
+            </div>
+
+            <div class="footer__brand">
+                <img src="assets/images/logo.png" alt="logo">
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

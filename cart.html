@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giftly — Корзина</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Montserrat+Alternates:wght@600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="scss/cart.css">
+</head>
+
+<body class="page">
+    <header class="header container">
+        <div class="header__grid">
+            <div class="header__left">
+                <a class="header__logo" href="index.html" aria-label="Giftly">
+                    <img src="assets/images/logo.png" alt="logo">
+                </a>
+            </div>
+
+            <nav class="header__center" aria-label="Главное меню">
+                <ul class="nav nav--main">
+                    <li class="nav__item"><a class="nav__link" href="index.html">О нас</a></li>
+                    <li class="nav__item"><a class="nav__link" href="catalog.html">Каталог</a></li>
+                    <li class="nav__item"><a class="nav__link" href="reviews.html">Отзывы</a></li>
+                    <li class="nav__item"><a class="nav__link" href="404.html">Подборки</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__right">
+                <a class="icon-btn" href="404.html" aria-label="Поиск">
+                    <img src="assets/images/loop_icon.png" alt="">
+                </a>
+                <a class="icon-btn" href="cart.html" aria-label="Корзина">
+                    <img src="assets/images/cart_icon.png" alt="">
+                </a>
+                <a class="icon-btn" href="404.html" aria-label="Профиль">
+                    <img src="assets/images/person_icon.png" alt="">
+                </a>
+            </div>
+
+
+            <button class="header__burger" type="button" aria-label="Открыть меню">
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+                <span class="header__burger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="cart">
+        <div class="container">
+            <h1 class="cart__title">Корзина</h1>
+
+            <div class="cart__grid">
+                <section class="cart-list">
+                    <h2 class="visually-hidden">Список товаров в корзине</h2>
+                    <article class="cart-item" data-price="30">
+                        <div class="cart-item__thumb cart-item__thumb--green">
+                            <img class="cart-item__img" src="assets/images/screwdriver.png" alt="Отвертка" width="56"
+                                height="56">
+                        </div>
+
+                        <div class="cart-item__content">
+                            <h2 class="cart-item__title">Отвертка</h2>
+                        </div>
+                        <div class="cart-item__price-block">
+                            <div class="cart-item__price">30 BYN</div>
+
+                            <div class="cart-item__qty qty" data-id="1">
+                                <button class="qty__btn qty__btn--minus" type="button"
+                                    aria-label="Уменьшить количество">−</button>
+                                <input class="qty__input" type="text" inputmode="numeric" value="1"
+                                    aria-label="Количество">
+                                <button class="qty__btn qty__btn--plus" type="button"
+                                    aria-label="Увеличить количество">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cart-item" data-price="110">
+                        <div class="cart-item__thumb cart-item__thumb--blue">
+                            <img class="cart-item__img" src="assets/images/christmas-tree.png" alt="Рождественская елка"
+                                width="56" height="56">
+                        </div>
+
+                        <div class="cart-item__content">
+                            <h2 class="cart-item__title">Рождественская елка</h2>
+                        </div>
+                        <div class="cart-item__price-block">
+                            <div class="cart-item__price">110 BYN</div>
+
+                            <div class="cart-item__qty qty" data-id="2">
+                                <button class="qty__btn qty__btn--minus" type="button"
+                                    aria-label="Уменьшить количество">−</button>
+                                <input class="qty__input" type="text" inputmode="numeric" value="1"
+                                    aria-label="Количество">
+                                <button class="qty__btn qty__btn--plus" type="button"
+                                    aria-label="Увеличить количество">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cart-item" data-price="450">
+                        <div class="cart-item__thumb cart-item__thumb--pink">
+                            <img class="cart-item__img" src="assets/images/fishing.png" alt="Удочка" width="56"
+                                height="56">
+                        </div>
+
+                        <div class="cart-item__content">
+                            <h2 class="cart-item__title">Удочка</h2>
+                        </div>
+                        <div class="cart-item__price-block">
+                            <div class="cart-item__price">450 BYN</div>
+
+                            <div class="cart-item__qty qty" data-id="3">
+                                <button class="qty__btn qty__btn--minus" type="button"
+                                    aria-label="Уменьшить количество">−</button>
+                                <input class="qty__input" type="text" inputmode="numeric" value="1"
+                                    aria-label="Количество">
+                                <button class="qty__btn qty__btn--plus" type="button"
+                                    aria-label="Увеличить количество">+</button>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+
+                <aside class="cart-aside">
+                    <form class="promo" action="#" method="post" autocomplete="off">
+                        <input class="promo__input" id="promocode" name="promocode" type="text"
+                            placeholder="Ввести промокод">
+                        <button class="promo__apply btn" type="button">Применить</button>
+                    </form>
+
+                    <div class="summary">
+                        <div class="summary__row">
+                            <span class="summary__label">Итого:</span>
+                            <span class="summary__total" id="summaryTotal">590 BYN</span>
+                        </div>
+                        <button class="btn btn--primary summary__checkout" type="button">Оформить заказ</button>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__contacts">
+                <div class="footer__line">Телефон: +375 (29) 123-45-67</div>
+                <div class="footer__line">Email: info@giftly.by</div>
+                <div class="footer__line">Адрес: г. Минск, ул. Подарочная, 10</div>
+            </div>
+
+            <div class="footer__links">
+                <div class="footer__links-block">
+                    <div class="footer__social">Instagram</div>
+                    <div class="footer__social">Facebook</div>
+                    <div class="footer__social">Telegram</div>
+                </div>
+            </div>
+
+            <div class="footer__brand">
+                <img src="assets/images/logo.png" alt="logo">
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script>
+        (function () {
+            const money = (n) => n.toFixed(0) + ' BYN';
+            const items = document.querySelectorAll('.cart-item');
+            const totalEl = document.getElementById('summaryTotal');
+
+            function recalc() {
+                let total = 0;
+                items.forEach((item) => {
+                    const price = parseFloat(item.dataset.price || '0');
+                    const qty = parseInt(item.querySelector('.qty__input').value || '0', 10);
+                    total += price * qty;
+                });
+                totalEl.textContent = money(total);
+            }
+
+            document.querySelectorAll('.qty').forEach((wrap) => {
+                const input = wrap.querySelector('.qty__input');
+                wrap.addEventListener('click', (e) => {
+                    if (e.target.matches('.qty__btn--plus')) {
+                        input.value = Math.min(99, (parseInt(input.value || '0', 10) + 1));
+                        recalc();
+                    }
+                    if (e.target.matches('.qty__btn--minus')) {
+                        input.value = Math.max(1, (parseInt(input.value || '0', 10) - 1));
+                        recalc();
+                    }
+                });
+                input.addEventListener('input', () => {
+                    input.value = input.value.replace(/[^0-9]/g, '');
+                    if (input.value === '' || parseInt(input.value, 10) < 1) input.value = 1;
+                    recalc();
+                });
+            });
+
+            recalc();
+        })();
+    </script>
+</body>
+
+</html>
